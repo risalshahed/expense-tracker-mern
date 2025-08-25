@@ -1,0 +1,26 @@
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.app input {
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+form button {
+  padding: 8px 16px;
+  background: #00c;
+  border: none;
+  color: white;
+}
+form button:hover {
+  background: #00f;
+}

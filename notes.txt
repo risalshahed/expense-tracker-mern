@@ -1,0 +1,8 @@
+npm create vite@latest
+
+if client is project name
+cd client
+npm i
+npm run dev
+
+npm i axios
