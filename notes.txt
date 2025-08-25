@@ -1,0 +1,14 @@
+* Create a Node Project
+- npm init -y
+
+* To Create a file with command prompt
+echo> filename (universal)
+touch filename (mac, unix)
+
+* Create folder
+mkdir foldername
+
+- Install Dependencies
+npm i express mongodb mongoose cors dotenv
+- Install Dev Dependencies
+npm i --save-dev nodemon
